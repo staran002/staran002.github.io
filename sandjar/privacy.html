@@ -6,17 +6,17 @@
 <title>Sand Jar: Privacy policy</title>
 <meta name="description" content="Privacy policy for the Sand Jar Android game by S&amp;T Mobile Apps.">
 <link rel="stylesheet" href="../style.css">
-<!-- Template-based policy (owner U3/U4: no lawyer). v1 = closed-test build CT1. Data inventory and code references:
+<!-- Template-based policy (owner U3/U4: no lawyer). v1.1 = production 1.0.0 (LR-02; LR-01b adds the Play In-App Review API, no data collected, owner 2026-11-25). Data inventory and code references:
      docs/tech/data-safety-ct1.md in the game repo. Update BEFORE any build that adds ads, purchases, analytics or crash SDKs. -->
 </head>
 <body>
 <header><a class="home" href="../">S&amp;T Mobile Apps</a></header>
 <main>
 <h1>Sand Jar privacy policy</h1>
-<p class="meta">Version 1 (closed test) &middot; Effective 16 November 2026</p>
+<p class="meta">Version 1.1 &middot; Effective 27 November 2026</p>
 
 <div class="card">
-<p><strong>In short:</strong> Sand Jar has no account and no sign-in. This version of the game does not collect personal data and does not send any data to us or to anyone else. Your progress is stored only on your phone. There are no ads, no in-app purchases, no analytics and no tracking in this version.</p>
+<p><strong>In short:</strong> Sand Jar has no account and no sign-in. This version of the game does not collect personal data and does not send any data to us or to anyone else. Your progress is stored only on your phone. There are no ads, no in-app purchases, no analytics and no tracking in this version. If you choose to rate the game, you do that in Google Play's own rating card, and Google Play (not the game) sends your rating.</p>
 </div>
 
 <h2>Who we are</h2>
@@ -32,12 +32,14 @@
 </ul>
 
 <h2>What we collect</h2>
-<p>Nothing. This version of Sand Jar makes no network requests: it loads no ads, has no analytics, crash-reporting or advertising tools (SDKs), and does not use any advertising ID. It does not ask for access to your location, contacts, photos, camera, microphone or files. The game plays fully offline.</p>
-<p>The app's Android manifest includes the standard "internet" permission because the app framework we use (Capacitor) includes it by default. This version does not use it to send or receive any data.</p>
+<p>Nothing. This version of Sand Jar makes no network requests: it loads no ads, has no analytics, crash-reporting or advertising tools (SDKs), and does not use any advertising ID. The only outside library it uses is Google's Play In-App Review library, which lets the game ask the Google Play app to show its rating card (see <a href="#rating">Rating the game</a>). It does not ask for access to your location, contacts, photos, camera, microphone or files. The game plays fully offline.</p>
+<p>The app's Android manifest lists only these permissions: <strong>internet</strong>, which the app framework we use (Capacitor) includes by default and which this version does not use to send or receive any data; <strong>vibrate</strong>, for the optional vibration feedback you can turn off in Settings; and an internal permission that Android's own support library uses so that only the app itself can talk to its parts (it gives no access to your data and you are never asked for it).</p>
 
 <h2>Things you choose to do</h2>
 <h3>Sharing a picture of your jar</h3>
 <p>When you tap <em>Share</em>, the game makes a picture of your jar and opens your phone's normal share menu. You choose where it goes (for example a messaging app). We do not receive the picture, and nothing is shared unless you tap Share and pick an app.</p>
+<h3 id="rating">Rating the game</h3>
+<p>Settings has a <em>Rate Sand Jar</em> row that opens the Sand Jar page in the Google Play app (or in your browser if the Play app is not available). Now and then, at a calm moment and never during a level, the game may also ask Google Play to show its own rating card. Any star rating or review you type there goes into Google Play's card and is sent by Google Play, not by the game. The game never receives your rating or review and is not even told whether you left one. Reviews are handled by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and Google Play's terms, and reviews you post publicly appear on the Google Play page.</p>
 <h3>Links</h3>
 <p>Links in the game (such as this policy) open in your browser or the Google Play app. Those apps have their own privacy policies.</p>
 <h3>Contacting us</h3>
@@ -45,7 +47,7 @@
 
 <h2>Google Play and Android</h2>
 <ul>
-  <li><strong>Google Play</strong> handles downloads and updates and may give us statistics such as install counts and anonymous crash and freeze reports ("Android vitals"), and, during the closed test, the feedback you choose to send through Google Play. Google processes this under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+  <li><strong>Google Play</strong> handles downloads and updates and may give us statistics such as install counts and anonymous crash and freeze reports ("Android vitals"), and feedback or reviews you choose to send through Google Play. Google processes this under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
   <li><strong>Android backup:</strong> if backup is turned on for your Google account, Android may back up the game's progress and settings (not the game log) to your account so you can restore them on a new phone. Google handles this backup; we cannot see it. You control it in your phone's backup settings.</li>
 </ul>
 
@@ -57,12 +59,12 @@
 
 <div class="card note">
 <h2 style="margin-top:0">Planned changes</h2>
-<p>Sand Jar is in testing. Later test builds are planned to add:</p>
+<p>The current version of Sand Jar is free and has no ads and no purchases. Future updates may add:</p>
 <ul>
   <li><strong>Ads</strong> through Google AdMob, with a consent screen (Google's User Messaging Platform) where the law requires it, and</li>
   <li><strong>Optional in-app purchases</strong> through Google Play Billing, possibly managed with RevenueCat.</li>
 </ul>
-<p>These will involve some data (for example an advertising ID and purchase records). <strong>We will update this policy before any build with these features is released</strong>, and the date at the top will change. This version 1 applies only to builds without ads or purchases.</p>
+<p>These would involve some data (for example an advertising ID and purchase records). <strong>We will update this policy before any update with ads or purchases is released</strong>, and the date at the top will change. This version 1.1 applies only to versions of the game without ads or purchases.</p>
 </div>
 
 <h2>Changes to this policy</h2>
