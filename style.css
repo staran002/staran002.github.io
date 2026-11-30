@@ -23,5 +23,13 @@ ul.links li { margin: .5rem 0; }
 ul.links a { display: block; padding: .75rem 1rem; background: var(--card); border: 1px solid var(--line); border-radius: 10px; text-decoration: none; font-weight: 600; }
 table { border-collapse: collapse; width: 100%; font-size: .95rem; }
 th, td { text-align: left; vertical-align: top; padding: .5rem; border-bottom: 1px solid var(--line); }
+th[scope="row"] { width: 34%; color: var(--muted); font-weight: 600; }
+.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: .75rem; padding: 0; list-style: none; }
+.shots li { margin: 0; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); }
+.shots a { text-decoration: none; font-size: .85rem; }
+img.icon { width: 96px; height: 96px; border-radius: 22px; float: right; margin: 0 0 1rem 1rem; }
+a.play { display: inline-block; padding: .75rem 1.25rem; background: var(--fg); color: var(--bg); border-radius: 10px; text-decoration: none; font-weight: 700; }
+a.play:hover, a.play:focus-visible { text-decoration: underline; }
 footer { color: var(--muted); font-size: .9rem; padding-top: 2rem; padding-bottom: 2rem; }
 footer a { color: var(--muted); }
